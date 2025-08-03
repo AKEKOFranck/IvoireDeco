@@ -316,6 +316,53 @@ li{
     
 }
 
+
+  .main_content{
+        flex-direction: column;
+       justify-content: center;
+    }
+
+    .first_bt:hover{
+         transform: scale(1.2);
+    }
+
+
+    .services_content{
+        width: 100%;
+        height: auto;
+        align-items: center;
+        position: relative;
+    }
+    .services_first_box{
+        width: 100%;
+        flex-direction: column;
+        position: relative;
+        gap: 100px;
+    }
+
+    .cont_photo{
+        width: 50%;
+        height: 50%;
+    }
+
+    .cont_img:hover{
+        transform: scale(1.2);
+    }
+
+    .cont_photo_other{
+        width: 100%;
+    }
+
+    footer{
+        flex-direction: column;
+        height: 700px;
+    }
+
+    .foot_list, .foot_title, .foot_social{
+        width: 100%;
+    }
+
+
 }
 
 
